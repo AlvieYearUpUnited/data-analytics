@@ -7,15 +7,15 @@
 
 # Description: This script tests various numeric
 #              conversion techniques
-# Author: Sam Q. Newprogrammer
+# Author: Alvie Ahmed
 
 
 # 2. Define the following variables:
 
-a = " 101.1 " # float variable
-b = '55' # integer variable
-c = "402 Stevens" # string variable
-d = 'Number 5 ' # string variable 
+a = " 101.1 "      # string variable
+b = '55'           # string variable
+c = "402 Stevens"  # string variable
+d = 'Number 5 '    # string variable 
 
 print (type(a))
 print (type(b))
@@ -28,8 +28,8 @@ print (type(d))
 
 a_new = float(a)          
 b_new = int(b)        
-# c_new = int(c)        # 'ValueError' recieved when cast as int()
-# d_new = float(d)      # 'ValueError' recieved when cast as float()
+#c_new = int(c)        # 'ValueError' recieved when cast as int()
+#d_new = float(d)      # 'ValueError' recieved when cast as float()
 
 # ----------------------------------------------------------------------------
 # 4. Once you have all new variables created (and error-producing lines
@@ -38,8 +38,8 @@ b_new = int(b)
 
 print (a_new, type(a_new)) 
 print (b_new, type(b_new))
-# print (type(c_new))
-# print (type(d_new))
+#print (type(c_new))
+#print (type(d_new))
 
 # ----------------------------------------------------------------------------
 # 5. For each variable, what happens when you try the following? Add comments 
@@ -48,27 +48,24 @@ print (b_new, type(b_new))
 # ---
 # a) Cast as integer using int()
  
-print (int(a_new)) # int(a_new): '101' due to variable being previously 
-#                                 casted as float
-print (int(b_new)) # int(b_new): '55'
-#print (int(c_new)) # 'ValueError' due to containing letters 
-#print (int(d_new)) # 'ValueError' due to containing letters 
+# print (int(a))    #  'ValueError' due to decimal point
+print (int(b))      #  55
+#print (int(c)) # 'ValueError' due to containing letters 
+#print (int(d)) # 'ValueError' due to containing letters 
 
 # ---
 # b) Cast as float using float()
 
-print(float(a_new)) # a_new: 101.1
-print(float(b_new)) # b_new: 55.0
-#print(float(c_new)) # 'Value error' due to containing letter
-#print(float(d_new)) # 'Value error' due to containing letter
-
-                    # c_new, d_new: 'Value error' due to containing letter
+print(float(a))  #  101.1
+print(float(b))  #  55.0
+#print(float(c)) # 'Value error' due to containing letter
+#print(float(d)) # 'Value error' due to containing letter
 
 # ---
 # c) For variable a, try casting into a float then integer, 
 #    like this: int(float(a))
 
-int(float(a))
+print(int(float(a)))
 
 #    int(float(a)) outputs '101'. It is being initially casted as a float(),
 #    then casted as int() afterwards, giving us a valid output 
@@ -77,3 +74,16 @@ int(float(a))
 # d) Use slicing to add just the numeric portion of the string to a new variable
 #    (remember, indexing always starts with 0!), and cast the number as an integer or
 #    string, whichever is appropriate
+
+c_num = int(c[:3])
+d_num = int(d[7:8])
+
+print(c_num, type(c_num))
+print(d_num, type(d_num))
+
+# ---
+# e) Use .strip() to remove leading and trailing spaces
+
+print(a.strip())
+print(d.strip())
+
