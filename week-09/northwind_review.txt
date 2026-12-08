@@ -1,0 +1,13 @@
+Alvie Ahmed
+
+
+Products
+---------
+ProductID: 1, 2, 3
+Purpose: Unique identifier for different products
+Primary Key: Yes
+Foreign Key: No
+PowerBI Valuable: Yes, because it has relationships with other tables as a primary key
+Properly Named?: Yes, it's clear and concise
+Data Type: Whole Number
+Calculations: Distinct count of products
